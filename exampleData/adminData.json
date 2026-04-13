@@ -1,0 +1,12 @@
+[
+	{
+		"Id": 1,
+		"FirstName": "System",
+		"LastName": "Admin",
+		"Email": "admin@startupnodeapi.com",
+		"Address": "Bangkok, Thailand",
+		"PhoneNumber": "0812345678",
+		"Password": "1234",
+		"RoleId": 1
+	}
+]

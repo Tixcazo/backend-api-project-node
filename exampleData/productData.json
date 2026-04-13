@@ -1,0 +1,162 @@
+[
+	{
+		"Id": 1,
+		"Name": "iPhone 15",
+		"Description": "Apple smartphone with OLED display and dual-camera system.",
+		"quantity": 25,
+		"Price": 32900.00,
+		"BrandId": 1
+	},
+	{
+		"Id": 2,
+		"Name": "MacBook Air 13",
+		"Description": "Lightweight Apple laptop for work, study, and everyday productivity.",
+		"quantity": 12,
+		"Price": 39900.00,
+		"BrandId": 1
+	},
+	{
+		"Id": 3,
+		"Name": "iPad Air",
+		"Description": "Apple tablet suited for note-taking, streaming, and creative tasks.",
+		"quantity": 18,
+		"Price": 24900.00,
+		"BrandId": 1
+	},
+	{
+		"Id": 4,
+		"Name": "AirPods Pro",
+		"Description": "Apple wireless earbuds with active noise cancellation.",
+		"quantity": 30,
+		"Price": 8990.00,
+		"BrandId": 1
+	},
+	{
+		"Id": 5,
+		"Name": "Galaxy S24",
+		"Description": "Samsung flagship smartphone with high-refresh AMOLED display.",
+		"quantity": 20,
+		"Price": 30900.00,
+		"BrandId": 2
+	},
+	{
+		"Id": 6,
+		"Name": "Galaxy Tab S9",
+		"Description": "Samsung premium tablet for entertainment and multitasking.",
+		"quantity": 10,
+		"Price": 27900.00,
+		"BrandId": 2
+	},
+	{
+		"Id": 7,
+		"Name": "Galaxy Watch 6",
+		"Description": "Samsung smartwatch with health tracking and workout features.",
+		"quantity": 22,
+		"Price": 7990.00,
+		"BrandId": 2
+	},
+	{
+		"Id": 8,
+		"Name": "Samsung 55-inch QLED TV",
+		"Description": "4K QLED smart television for movies, sports, and gaming.",
+		"quantity": 8,
+		"Price": 25900.00,
+		"BrandId": 2
+	},
+	{
+		"Id": 9,
+		"Name": "Sony WH-1000XM5",
+		"Description": "Sony over-ear headphones with industry-leading noise cancellation.",
+		"quantity": 15,
+		"Price": 12990.00,
+		"BrandId": 3
+	},
+	{
+		"Id": 10,
+		"Name": "PlayStation 5",
+		"Description": "Sony home gaming console with fast SSD and 4K gaming support.",
+		"quantity": 9,
+		"Price": 18990.00,
+		"BrandId": 3
+	},
+	{
+		"Id": 11,
+		"Name": "Sony Bravia 65-inch TV",
+		"Description": "Large-screen 4K smart TV with cinematic picture quality.",
+		"quantity": 6,
+		"Price": 34900.00,
+		"BrandId": 3
+	},
+	{
+		"Id": 12,
+		"Name": "Sony Alpha a6400",
+		"Description": "Mirrorless camera popular for travel, vlogging, and photography.",
+		"quantity": 7,
+		"Price": 32990.00,
+		"BrandId": 3
+	},
+	{
+		"Id": 13,
+		"Name": "Nike Air Force 1",
+		"Description": "Classic Nike lifestyle sneaker with durable leather upper.",
+		"quantity": 35,
+		"Price": 4200.00,
+		"BrandId": 4
+	},
+	{
+		"Id": 14,
+		"Name": "Nike Air Zoom Pegasus 40",
+		"Description": "Nike running shoes designed for daily training and comfort.",
+		"quantity": 28,
+		"Price": 5200.00,
+		"BrandId": 4
+	},
+	{
+		"Id": 15,
+		"Name": "Nike Sportswear Club Hoodie",
+		"Description": "Nike fleece hoodie for casual wear and light outdoor use.",
+		"quantity": 24,
+		"Price": 2100.00,
+		"BrandId": 4
+	},
+	{
+		"Id": 16,
+		"Name": "Nike Brasilia Gym Bag",
+		"Description": "Medium-size Nike duffel bag for gym gear and short trips.",
+		"quantity": 19,
+		"Price": 1400.00,
+		"BrandId": 4
+	},
+	{
+		"Id": 17,
+		"Name": "Adidas Ultraboost Light",
+		"Description": "Adidas running shoes with responsive cushioning for long wear.",
+		"quantity": 21,
+		"Price": 6900.00,
+		"BrandId": 5
+	},
+	{
+		"Id": 18,
+		"Name": "Adidas Stan Smith",
+		"Description": "Iconic Adidas sneaker with minimalist tennis-inspired design.",
+		"quantity": 26,
+		"Price": 3800.00,
+		"BrandId": 5
+	},
+	{
+		"Id": 19,
+		"Name": "Adidas Tiro 23 Training Pants",
+		"Description": "Slim-fit Adidas training pants for sport and casual wear.",
+		"quantity": 17,
+		"Price": 1800.00,
+		"BrandId": 5
+	},
+	{
+		"Id": 20,
+		"Name": "Adidas Classic Backpack",
+		"Description": "Everyday Adidas backpack for school, commuting, and travel.",
+		"quantity": 29,
+		"Price": 1200.00,
+		"BrandId": 5
+	}
+]
